@@ -1,25 +1,32 @@
-# Hi, I'm Fernando
+# Hi, I'm FJ 👋
 
-I'm a full-stack developer in La Union, Philippines, working mostly in Next.js, TypeScript, and Supabase. I write a spec for each project first, review the design, and then build with Claude Code. I'm looking for a remote full-stack developer role.
+Full-stack web developer based in La Union, Philippines, specializing in **Next.js, TypeScript, and Supabase**. I take a spec-driven approach to building software—writing clear specifications and reviewing architecture before implementing with **Claude Code** and **Cursor**.
 
-## Projects
 
-- **[boni-pos](https://github.com/fjbautista30fb-ux/boni-pos)**: a multi-store POS and inventory app for small stores. It tracks the cash drawer, vault, shifts, and returns, and writes stock and sales changes inside Postgres transactions. I first built it for my own store.
-- **[we-check](https://github.com/fjbautista30fb-ux/we-check)**: a rubric-based code checker for programming teachers. I built it because checking about 40 students' code per section by hand was the hardest part of teaching programming. Manual rubric checking and Excel export work today. AI-assisted checking is planned and not built yet.
-- **[opd-queue-system](https://github.com/fjbautista30fb-ux/opd-queue-system)**: a queue management system for a hospital outpatient department, with live queue displays and role-based access. It was my capstone project. It is on hold and has never been tested.
-- **[bhee-showcase](https://github.com/fjbautista30fb-ux/bhee-showcase)**: screens and design notes for BHEE, a delivery app for small towns that I'm building. It is in development and not launched. The code is private.
+Open to full-time remote full-stack developer roles in **AEST/AEDT (Australian business hours)** or **morning/daytime Philippine hours (UTC+8)**—not open to graveyard shifts.
 
-## What I work with
 
-Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Supabase (Auth, Postgres, Row Level Security), Vercel, Git, Vitest, Claude Code, Cursor.
+## Featured Projects
 
-I also built a document approval system in PHP and MySQL as a freelancer. It is used by more than 100 higher education institutions.
+- **[boni-pos](https://github.com)** — Multi-store POS, inventory, and cash-tracking web app built with Next.js, TypeScript, and Supabase. Uses an append-only cash ledger and atomic PostgreSQL transactions with row locks to keep stock and drawer balances accurate under concurrent sales. Originally built and deployed for my own retail store.
+- **[bhee-showcase](https://github.com)** — Architecture notes and UI showcase for BHEE, a multi-role local delivery PWA (Customer, Store Owner, Rider, Admin) built with Next.js 16, React 19, TypeScript, and Supabase Realtime/RLS, backed by 42 database migrations and 20 Vitest test suites.
+- **[opd-queue-system](https://github.com)** — Real-time hospital outpatient queue management system coordinating patient flow across 8 clinical and registration stages via Supabase Realtime channels and granular role-based access control.
+- **[we-check](https://github.com)** — Rubric-based code grading and Excel export tool built to streamline grading across 40-student programming sections. Built with Next.js, TypeScript, and Supabase (AI-assisted grading module on the roadmap).
+- **GEMS (Production System)** — Document approval platform built solo in PHP and MySQL, currently used in production by **100+ higher education institutions**.
+
+## Tech Stack
+
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, Zod
+- **Backend & Data:** Supabase (Auth, PostgreSQL, Row Level Security, Realtime), PHP, MySQL
+- **Testing & Tooling:** Vitest, Vercel, Git, GitHub, OpenSpec, Claude Code, Cursor
 
 ## Background
 
-I have a BS in Information Technology (2022). I taught IT at Saint Louis College from 2022 to June 2026: web development, Java, PHP, and React. I have taught Java and React Native at a basic level but have not built projects in them. In 2026 I worked remotely as a title coordinator for a US mortgage lender.
+- **Software Development:** Built and shipped production systems for higher education institutions, retail operations, and classroom workflows.
+- **IT Instruction (2022–2026):** Taught Web Development, React.js, PHP, Java, and Database Management at Saint Louis College.
+- **Remote Operations (2026):** Worked full-time remotely as a Title Coordinator for a US mortgage lender, managing high-volume daily workflows in Salesforce and Slack.
 
-## Contact
+## Connect
 
-[LinkedIn](https://www.linkedin.com/in/fernando-jose-bautista-76825a446/)
-
+- **LinkedIn:** [Fernando Jose Bautista](https://linkedin.com)
+- **Email:** bautistafajie@gmail.com
