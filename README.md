@@ -12,6 +12,7 @@ Open to full-time remote full-stack developer roles in **AEST/AEDT (Australian b
 - **[bhee-showcase](https://github.com/fjbautista30fb-ux/bhee-showcase)** — Architecture notes and UI showcase for BHEE, a multi-role local delivery PWA (Customer, Store Owner, Rider, Admin) built with Next.js 16, React 19, TypeScript, and Supabase Realtime/RLS, backed by 42 database migrations and 20 Vitest test suites.
 - **[opd-queue-system](https://github.com/fjbautista30fb-ux/bhee-showcase)** — Real-time hospital outpatient queue management system coordinating patient flow across 8 clinical and registration stages via Supabase Realtime channels and granular role-based access control.
 - **[we-check](https://github.com)** — Rubric-based code grading and Excel export tool built to streamline grading across 40-student programming sections. Built with Next.js, TypeScript, and Supabase (AI-assisted grading module on the roadmap).
+- **[Brain Collision](https://github.com/fjbautista30fb-ux/event)** — Live team quiz and pageant judging system for school events, run over a local network. Socket.io pushes questions and timers to team screens, and judges' scores roll up into per-criterion and overall rankings. Built with Next.js, TypeScript, Prisma, and SQLite.
 - **GEMS (Production System)** — Document approval platform built solo in PHP and MySQL, currently used in production by **100+ higher education institutions**.
 
 ## Tech Stack
